@@ -1,8 +1,10 @@
 
 * Copy
+
   $ ansible atlanta -m copy -a "src=/etc/hosts dest=/tmp/hosts"
 
 * File handling
+
   $ ansible webservers -m file -a "dest=/srv/foo/a.txt mode=600"
   $ ansible webservers -m file -a "dest=/srv/foo/b.txt mode=600 owner=mdehaan group=mdehaan"
   $ ansible webservers -m file -a "dest=/path/to/c mode=755 owner=mdehaan group=mdehaan state=directory"
@@ -11,9 +13,11 @@
   $ ansible webservers -m file -a "dest=/path/to/c state=absent"
 
 * Sudo 권한으로 설치
+
   ansible webservers -m yum -a "name=git state=present" -b
 
 * git clone from github
+
   ansible webservers -m git -a "repo=https://github.com/SungchulKm/Hello-World.git dest=/home/ec2-user/myapp version=HEAD"
 
 * Windows Setup
