@@ -19,6 +19,11 @@
 * Windows Setup
   1. Winrm 설치
      sudo pip install "pywinrm>=0.1.1"
+     
+     또는
+     sudo apt-get install python-winrm
+
+     
 
   2. Active Directory Support
      sudo yum -y install python-devel krb5-devel krb5-libs krb5-workstation
